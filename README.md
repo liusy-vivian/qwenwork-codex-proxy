@@ -7,7 +7,7 @@
 ## 安装
 
 ```powershell
-git clone https://github.com/<你的用户名>/qwenwork-codex-proxy.git
+git clone https://github.com/liusy-vivian/qwenwork-codex-proxy.git
 cd qwenwork-codex-proxy
 npm install        # 装 dsh-qwenwork-connect（协议层依赖）
 ```
@@ -31,7 +31,7 @@ npm install        # 装 dsh-qwenwork-connect（协议层依赖）
 | `start.bat -Site intl` | 用国际版账号 |
 | `stop.bat` | 停掉后台代理（读 `.proxy.pid`） |
 
-后台模式的日志在 `logs/proxy.err.log`，PID 记在 `.proxy.pid`。
+后台模式的日志在 `logs/proxy.err.log`，PID 记在 `.proxy.pid`，api key和服务端口也在`.proxy.pid`。
 
 ## 手动启动
 
