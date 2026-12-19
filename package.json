@@ -1,0 +1,20 @@
+{
+  "name": "qwenwork-codex-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "把千问办公账号包装成 OpenAI 兼容 API Key 端点，供 Codex CLI / cc-switch 使用",
+  "bin": { "qwenwork-codex-proxy": "server.mjs" },
+  "scripts": {
+    "start": "node server.mjs",
+    "login": "node server.mjs login",
+    "status": "node server.mjs status",
+    "models": "node server.mjs models",
+    "test": "node selftest.mjs"
+  },
+  "dependencies": {
+    "dsh-qwenwork-connect": "^3.2.2"
+  },
+  "engines": { "node": ">=24.22.3" }
+}

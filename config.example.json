@@ -1,0 +1,11 @@
+{
+  "key": "sk-qwenwork-local",
+  "host": "127.0.0.1",
+  "port": 8787,
+  "site": "cn",
+  "defaultModel": null,
+  "modelMap": {},
+  "forceProtocol": null,
+  "maxOutputTokens": null,
+  "verbose": false
+}
